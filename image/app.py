@@ -3,7 +3,7 @@ import redis.asyncio as redis
 import time
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.responses import JSONResponse, FileResponse
-
+from fastapi.staticfiles import StaticFiles
 
 from datetime import datetime
 import os

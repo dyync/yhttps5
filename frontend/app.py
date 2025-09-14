@@ -44,8 +44,8 @@ async def update_timer():
 BACKEND_URL = f'http://container_backend:{os.getenv("BACKEND_PORT")}/docker'
 IMAGE_URL = f'http://container_image:{os.getenv("IMAGE_PORT")}/generate'
 
-IMAGE_DEFAULT = f'/image/dragon.png'
-VIDEO_DEFAULT = f'/video/napoli.mp4'
+IMAGE_DEFAULT = f'./image/dragon.png'
+VIDEO_DEFAULT = f'./video/napoli.mp4'
 REQUEST_TIMEOUT = 300
 
 def wait_for_backend():
